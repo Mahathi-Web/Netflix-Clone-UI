@@ -1,0 +1,52 @@
+.card1{
+    background-color: rgb(170, 170, 255);
+    height: 200px;
+    width: 300px;
+}
+.card2{
+    background-color: violet;
+}
+.card3{
+    color: black;
+}
+h1{
+    color: goldenrod;
+}
+.card1 h1{
+    color: brown;
+}
+.card2 h1{
+    color: bisque;
+    background-color: rgb(56, 10, 240);
+    text-align: center;
+    height: 200px;
+    width: 180px;
+}
+.card3 {
+    
+    height: 350px;
+    width: 400px;
+    background-color: rgb(8, 108, 215);
+}
+.card3 .box{
+height: 180px;
+width: 200px;
+background-color: rgb(230, 162, 233);
+}
+.card3 h2{
+    color: black;
+    height: 100px;
+    width: 400;
+}
+.card3> .box> h2
+{
+    color: yellow;
+    background-color: brown;
+    /* text-align: center; */
+}
+ul > #5 {
+    font-size: 40px;
+}
+ul > #5 + li{
+    background-color: blueviolet;
+}

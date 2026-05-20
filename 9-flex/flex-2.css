@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* height: 200px;
+    width: 100%; */
+}
+nav{
+    background-color: red;
+    display: flex;
+    justify-content: space-around;
+    
+}
+nav > ul{
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    text-transform: capitalize;
+    text-transform: uppercase;
+    font-weight: 10px;
+    
+}
+/* nav > ul > li{
+    flex-direction: column;
+    display: inline-block;
+    gap: 20px;
+    
+} */
+nav > ul > li {
+    display: flex;
+    align-items: center;   
+}
+button{
+    justify-content: center;
+    width: 160px;
+    background-color: blue;
+    color: white;
+}

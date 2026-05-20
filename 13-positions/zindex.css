@@ -1,0 +1,9 @@
+.outer{
+    height: 100vh;
+    background: linear-gradient(skyblue,white);
+}
+.inner{
+    height: 70%;
+    width: 85%;
+    background: linear-gradient(salmon,lightpink);
+}

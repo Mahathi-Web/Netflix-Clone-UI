@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.body{
+   text-align: center;
+    
+}
+p{
+    text-indent: 10px;
+    
+    line-height: 1.3rem;
+    font-style: italic;
+    padding-left: 20px;
+    margin: auto;
+    margin-top: 50px;
+}
+.card1{
+    margin-top: 20px;
+    padding: 20px;
+    border-color: cornflowerblue;
+    margin: 50px;
+    border-radius: 50%;
+}
+.card1{
+    display: flexbox;
+    justify-content: center;
+    align-items: center;
+}

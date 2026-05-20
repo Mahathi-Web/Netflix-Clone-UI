@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: rgb(2, 4, 24);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.inner{
+   background-color: blue;
+   position: relative;
+   width: 80%;
+   height: 80%;
+   /* position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%); */
+}
+.inner > #burg{
+    height: 100%;
+    position: absolute;
+   
+    right: 250px;
+    
+}
+.inner > #jui{
+    
+    position: absolute;
+    height: 100%;
+    left: 240px;
+
+    
+    
+}
+.inner > #off{
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 220px;
+    bottom: 20px;
+    animation: spin 2s linear infinite;
+}
+
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

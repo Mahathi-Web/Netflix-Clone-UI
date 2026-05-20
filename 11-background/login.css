@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: rgb(188, 182, 182);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.outer .left{
+    flex-basis: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    
+}
+.outer   .right{
+   flex-basis: 50%;
+   height: 100vh;
+   background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+  form{
+        display: block;
+        text-transform: capitalize;
+        
+        
+
+  }
+    form > label{
+        display: block;
+        text-transform: capitalize;
+        width: 100%;
+        padding: 10px;
+        font-size: large;
+        
+        
+    }
+    form  > label > input {
+        display: block;
+        text-transform: capitalize;
+        width: 100%;
+        padding: 10px ;
+        margin-right: 40px;
+        
+    }
+  
+.outer > .left > fieldset {
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    color: rgb(16, 9, 9);
+    display: block; 
+    align-items: center;
+   padding: 30px; 
+    
+}
+
+.right > img{
+    display: inline;
+    
+}
+button{
+    display: flex;
+    align-items: center;
+}

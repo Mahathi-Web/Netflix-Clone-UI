@@ -1,0 +1,272 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background-color: rgb(231, 207, 207);
+    background:linear-gradient(rgba(6, 3, 3, 0.8), rgba(6, 6, 6, 0.8)),
+    url("https://cdn.mos.cms.futurecdn.net/rDJegQJaCyGaYysj2g5XWY.jpg");
+    background-repeat: no-repeat;
+    background: linear-gradient();
+    background-size: cover;
+    height: 100vh;
+}
+.outer > .part1{
+}
+nav > img{
+   
+    margin-right: 700px;
+    height: 60px;
+    width: 180px;
+    margin-top: 30px;
+}
+.outer > .part1 > nav{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.outer nav > select{
+    
+     margin-right: 20px;
+    padding: 10px;
+    font-size: large;
+    border-radius: 3px;
+    border: none;
+    width: 110px;
+    text-transform: capitalize;
+    color: rgb(21, 5, 5);
+}
+nav > button{
+    margin-right: 20px;
+    padding: 10px;
+    font-size: large;
+    border-radius: 3px;
+    border: none;
+    width: 90px;
+    text-transform: capitalize;
+    color: white;
+    background-color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.card > h1{
+    margin-top: 180px;
+    text-transform: capitalize;
+    color: white;
+    align-items: center;
+    /* font-family: 'Montserrat', sans-serif; */
+    font-size: 4rem;   
+    font-weight: 900;
+    line-height: 1.1;
+    font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+}
+.card >.card1{
+    display: inline;
+    padding: 10px;
+}
+.card1 > input{
+    padding: 15px;
+    width: 400px;
+    text-transform: capitalize;
+    font-size: 20px;
+    margin-right: 90px;
+    border: none;
+    color: white;
+    
+}
+.card1 >button{
+    padding: 15px;
+    width: 300px;
+    text-transform: capitalize;
+    font-size: 20px;
+    border: none;
+    color: white;
+    background-color: red;
+   
+}
+button:hover{
+    cursor: pointer;
+}
+.card {
+    color: white;
+}
+.card > h4{
+    font-size: 20px;
+    /* font-family: 'Arial', 'Helvetica', sans-serif ; */
+    font-family: 'Montserrat', sans-serif;  
+    font-size: 18px;
+    font-weight: 400; 
+    color: white; 
+    line-height: 1.5;
+    text-transform: capitalize;
+}
+.card > p{
+ 
+    text-transform: capitalize; 
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    line-height: 1.5;  
+}
+.part2 {
+    height: 100vh;
+    background-color: black;
+    
+  
+}
+.part2 > .slidey{
+    scroll-snap-type: proximity;
+    gap: 60px;
+    justify-content: space-around;
+    
+}
+
+.zoomey{
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 3px  rgb(119, 8, 231);
+}
+.zoomey:hover{
+    transform: scale(1.1);
+}
+ .slidey{
+   
+   background-color: black;
+   height: 300px;
+   display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  
+   
+}
+
+.p{
+
+}
+.part2 > #h1{
+    color: white;
+    /* margin-left: 110px;
+    margin-top: 170px; */
+    
+}
+ h1{
+    color: white;
+}
+.slidey > h1{
+    color: rgb(135, 7, 7);
+    border-color: 3px white;
+    font-size: 100px;
+
+}
+#img1{
+    height: 250px;
+    width: 250px;
+}
+#img2{
+    height: 250px;
+    width: 250px;
+}
+#img3{
+    height: 250px;
+    width: 250px;
+}
+#img4{
+    height: 250px;
+    width: 250px;
+}
+#img5{
+    height: 250px;
+    width: 250px;
+}
+#img6{
+    height: 250px;
+    width: 250px;
+}
+#img7{
+    height: 250px;
+    width: 250px;
+}
+#img8{
+    height: 250px;
+    width: 250px;
+}
+#img9{
+    height: 250px;
+    width: 250px;
+}#img10{
+    height: 250px;
+    width: 250px;
+}
+
+nav{
+    color: white;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    
+}
+nav >.box1{
+    height: 200px;
+    width: 250px;
+    color: white;
+    background: linear-gradient(rgb(5, 5, 32),rgb(1, 1, 12));
+    border-radius: 20px;
+    padding: 40px;
+}
+.box1 > h4{
+    font-size: 21px;
+    
+}
+.box2 > h4{
+    font-size: 21px;
+    
+}
+.box3 > h4{
+    font-size: 21px;
+    
+}
+.box4 > h4{
+    font-size: 21px;
+    
+}
+nav >.box2{
+    height: 200px;
+    width: 250px;
+    color: white;
+     background: linear-gradient(rgb(5, 5, 32),rgb(1, 1, 12));
+    border-radius: 20px;
+    padding: 40px;
+}
+nav >.box3{
+    height: 200px;
+    width: 250px;
+    color: white;
+    background: linear-gradient(rgb(5, 5, 32),rgb(1, 1, 12));
+    border-radius: 20px;
+    padding: 40px;
+    
+}
+nav >.box4{
+    height: 200px;
+    width: 250px;
+    color: white;
+     background: linear-gradient(rgb(5, 5, 32),rgb(1, 1, 12));
+    border-radius: 20px;
+    padding: 30px;
+}

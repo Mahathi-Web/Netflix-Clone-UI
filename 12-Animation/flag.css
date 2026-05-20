@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    
+}
+.outer .top{
+    height: 33vh;
+    background-color: orange;
+}
+.outer .middle{
+    height: 34vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.outer .bottom{
+    height: 33vh;
+    background-color: green;
+}
+.outer img{
+    height: 34vh;
+    animation: rotate 3s alternate infinite;
+}
+@keyframes Rotate {
+    from{}
+    to{
+        transform: rotate(360deg);
+    }
+}
